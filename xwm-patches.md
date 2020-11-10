@@ -1,4 +1,3 @@
-### Overview
 The following is a portal for users to collaborate and share `xwm` patches. Patches can be fairly large and, therefore, will not be hosted as part of the regular git source.  
 
 ### Rules
