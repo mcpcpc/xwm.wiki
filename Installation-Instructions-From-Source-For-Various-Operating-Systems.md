@@ -1,5 +1,18 @@
 ## KISS Linux
 
+The Community library is required.
+
+```shell
+kiss b xwm
+kiss i xwm
+```
+
+Note that removing the installed program from *source* is just as easy.
+
+```shell
+kiss r xwm
+```
+
 ## Debian OS
 
 Make sure that you have the required dependencies.
